@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Earbud &amp; Call Control</string>
+    <string name="accessibility_service_label">Earbud &amp; Call Control</string>
+    <string name="accessibility_service_description">Handles screen-on volume-hold music skipping and Volume Up incoming call answering.</string>
+    <string name="channel_name">Earbud &amp; Call Monitor</string>
+    <string name="channel_description">Keeps screen-off volume long-press listener and call controls active.</string>
+</resources>
